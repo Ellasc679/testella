@@ -1,70 +1,111 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>גן החיות הקסום</title>
+<title>NutriMax - מוצרי תזונה ובריאות</title>
 
 <style>
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, sans-serif;
+    font-family:Segoe UI,Arial,sans-serif;
 }
 
 body{
-    background:#f4f9f4;
+    background:#f7faf7;
     color:#333;
 }
 
 header{
-    height:60vh;
-    background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
-    url("https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=1600&q=80");
-    background-size:cover;
-    background-position:center;
+    background:linear-gradient(135deg,#2e7d32,#43a047);
+    color:white;
+    padding:20px 8%;
+}
+
+nav{
     display:flex;
+    justify-content:space-between;
     align-items:center;
-    justify-content:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.hero{
+    padding:100px 8%;
     text-align:center;
     color:white;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
 }
 
-header h1{
-    font-size:4rem;
-    text-shadow:2px 2px 8px rgba(0,0,0,0.5);
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
 }
 
-section{
-    padding:60px 20px;
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
 }
 
-.title{
+.btn{
+    background:#ffca28;
+    color:#222;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+}
+
+.section{
+    padding:70px 8%;
+}
+
+.section-title{
     text-align:center;
-    margin-bottom:40px;
-    font-size:2.2rem;
+    font-size:36px;
     color:#2e7d32;
+    margin-bottom:50px;
 }
 
-.animals{
+.products{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
     gap:25px;
-    max-width:1200px;
-    margin:auto;
 }
 
 .card{
     background:white;
-    border-radius:20px;
+    border-radius:18px;
     overflow:hidden;
-    box-shadow:0 5px 15px rgba(0,0,0,0.15);
-    transition:0.3s;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
 }
 
 .card:hover{
-    transform:translateY(-10px);
+    transform:translateY(-8px);
 }
 
 .card img{
@@ -77,72 +118,166 @@ section{
     padding:20px;
 }
 
-.card-content h3{
-    color:#388e3c;
+.card h3{
     margin-bottom:10px;
+    color:#2e7d32;
 }
 
-.card-content p{
-    line-height:1.6;
+.price{
+    font-size:22px;
+    color:#43a047;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+.buy-btn{
+    width:100%;
+    border:none;
+    background:#43a047;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+.feature span{
+    font-size:45px;
 }
 
 footer{
-    background:#2e7d32;
+    background:#1b5e20;
     color:white;
     text-align:center;
-    padding:20px;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
 }
 </style>
 </head>
-
 <body>
 
 <header>
-    <h1>🦁 גן החיות הקסום</h1>
+    <nav>
+        <div class="logo">🥗 NutriMax</div>
+
+        <ul>
+            <li><a href="#">דף הבית</a></li>
+            <li><a href="#">מוצרים</a></li>
+            <li><a href="#">מבצעים</a></li>
+            <li><a href="#">אודות</a></li>
+            <li><a href="#">צור קשר</a></li>
+        </ul>
+    </nav>
 </header>
 
-<section>
-    <h2 class="title">החיות שלנו</h2>
+<section class="hero">
+    <h1>בריאות מתחילה בתזונה נכונה</h1>
+    <p>מבחר מוצרי תזונה איכותיים, ויטמינים ותוספי תזונה במחירים מעולים.</p>
+    <a href="#" class="btn">קנה עכשיו</a>
+</section>
 
-    <div class="animals">
+<section class="section">
+    <h2 class="section-title">המוצרים המובילים שלנו</h2>
+
+    <div class="products">
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=800&q=80" alt="אריה">
+            <img src="https://images.unsplash.com/photo-1579722821273-0f6c5d44362f?auto=format&fit=crop&w=800&q=80">
             <div class="card-content">
-                <h3>אריה</h3>
-                <p>מלך החיות, ידוע בעוצמתו ובנוכחותו המרשימה.</p>
+                <h3>אבקת חלבון פרימיום</h3>
+                <p>24 גרם חלבון למנה, בטעם וניל עשיר.</p>
+                <div class="price">₪149</div>
+                <button class="buy-btn">הוסף לעגלה</button>
             </div>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=800&q=80" alt="פיל">
+            <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=800&q=80">
             <div class="card-content">
-                <h3>פיל</h3>
-                <p>היונק היבשתי הגדול בעולם, חכם ובעל זיכרון מצוין.</p>
+                <h3>אומגה 3</h3>
+                <p>תמיכה בבריאות הלב והמוח.</p>
+                <div class="price">₪79</div>
+                <button class="buy-btn">הוסף לעגלה</button>
             </div>
         </div>
 
         <div class="card">
-            <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=800&q=80" alt="ג'ירפה">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80">
             <div class="card-content">
-                <h3>ג'ירפה</h3>
-                <p>בעל החיים הגבוה ביותר בעולם עם צוואר ארוך במיוחד.</p>
-            </div>
-        </div>
-
-        <div class="card">
-            <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=800&q=80" alt="זברה">
-            <div class="card-content">
-                <h3>זברה</h3>
-                <p>מפורסמת בזכות הפסים הייחודיים שלה שאינם זהים לאף זברה אחרת.</p>
+                <h3>מולטי ויטמין</h3>
+                <p>פורמולה יומית מלאה לאורח חיים בריא.</p>
+                <div class="price">₪59</div>
+                <button class="buy-btn">הוסף לעגלה</button>
             </div>
         </div>
 
     </div>
 </section>
 
+<section class="section">
+    <h2 class="section-title">למה לבחור בנו?</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <span>🚚</span>
+            <h3>משלוח מהיר</h3>
+            <p>אספקה לכל הארץ.</p>
+        </div>
+
+        <div class="feature">
+            <span>✅</span>
+            <h3>איכות גבוהה</h3>
+            <p>מוצרים ממותגים מובילים.</p>
+        </div>
+
+        <div class="feature">
+            <span>💳</span>
+            <h3>תשלום מאובטח</h3>
+            <p>רכישה בטוחה ומהירה.</p>
+        </div>
+
+        <div class="feature">
+            <span>⭐</span>
+            <h3>שירות מקצועי</h3>
+            <p>צוות מומחים זמין עבורך.</p>
+        </div>
+
+    </div>
+</section>
+
 <footer>
-    © 2026 גן החיות הקסום | כל הזכויות שמורות
+    © 2026 NutriMax | כל הזכויות שמורות
 </footer>
 
 </body>
